@@ -70,9 +70,7 @@ export default [
 ]
 ```
 
-### React and JSX
-
-React rules aren't included, as `eslint-plugin-react` doesn't support ESLint 10. On ESLint 9, `.jsx` files can also get false `no-unused-vars` errors for components only used in JSX. ESLint 10 fixes this. `.tsx` files aren't affected.
+React rules aren't included. Add a React plugin in your own config if you need them.
 
 ## Releasing
 
