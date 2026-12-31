@@ -12,6 +12,8 @@ Beyonk ESLint rules
 
 ## Usage
 
+Supports ESLint 9.22 and above, and ESLint 10.
+
 Installation:
 
 ```bash
