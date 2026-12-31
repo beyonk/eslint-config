@@ -33,7 +33,8 @@
   },
   "devDependencies": {
     "eslint": "^9.39.4",
-    "eslint-formatter-junit": "^8.40.0"
+    "eslint-formatter-junit": "^8.40.0",
+    "pkg-pr-new": "^0.0.96"
   },
   "peerDependencies": {
     "eslint": "^9.22.0 || ^10.0.0"
