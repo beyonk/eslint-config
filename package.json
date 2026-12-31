@@ -21,19 +21,19 @@
   },
   "homepage": "https://github.com/beyonk/eslint-config#readme",
   "dependencies": {
-    "@eslint/js": "^9.39.4",
+    "@eslint/js": "^9.39.5",
     "@vitest/eslint-plugin": "^1.6.30",
     "eslint-plugin-import-x": "^4.20.5",
     "eslint-plugin-mocha": "^11.3.0",
     "eslint-plugin-svelte": "^3.24.1",
-    "globals": "^16.5.0",
+    "globals": "^17.15.1",
     "neostandard": "^0.14.2",
     "svelte": "^5.55.8",
     "svelte-eslint-parser": "^1.13.0"
   },
   "devDependencies": {
-    "eslint": "^9.39.4",
-    "eslint-formatter-junit": "^8.40.0",
+    "eslint": "^9.39.5",
+    "eslint-formatter-junit": "^9.0.1",
     "pkg-pr-new": "^0.0.96"
   },
   "peerDependencies": {
