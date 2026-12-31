@@ -12,6 +12,8 @@ Beyonk ESLint rules
 
 ## Usage
 
+Supports ESLint 9.22 and above, and ESLint 10.
+
 Installation:
 
 ```bash
@@ -67,6 +69,8 @@ export default [
   ...svelteTypescript(svelteConfig)
 ]
 ```
+
+React rules aren't included. Add a React plugin in your own config if you need them.
 
 ## Releasing
 

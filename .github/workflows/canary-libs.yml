@@ -1,0 +1,26 @@
+name: canary-libs
+
+on:
+  push:
+    branches:
+      - 'feature/by-*'
+
+permissions:
+  contents: read
+
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        uses: actions/checkout@v7
+
+      - name: set up node and pnpm
+        run: |
+          npm i -g corepack@latest
+          corepack enable
+          corepack install
+          pnpm i
+
+      - name: publish canary
+        run: pnpm exec pkg-pr-new publish --previewVersion --packageManager=pnpm --commentWithDev --no-template
