@@ -5,7 +5,7 @@ import { error, always, off } from './constants.js'
 /** @param {{ ts?: boolean }} [options] @returns {import('eslint').Linter.Config[]} */
 export default function base ({ ts = false } = {}) {
   return [
-    ...neostandard({ ts, files: [ '**/*.svelte' ] }),
+    ...neostandard({ ts, files: [ '**/*' ] }),
     plugins.promise.configs['flat/recommended'],
     {
       plugins: { 'import-x': importX },
